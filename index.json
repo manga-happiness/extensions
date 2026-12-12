@@ -1,0 +1,1085 @@
+{
+  "indexVersion": 1,
+  "name": "Manga Happiness Sources",
+  "sources": [
+    {
+      "manifest": {
+        "id": "de.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "de",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "1893513843840146580",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "en.asurascans",
+        "name": "Asura Scans",
+        "language": "en",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/en/asurascans",
+          "sourceId": "6247824327199706550",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.asurascans/1.0.0/source.tar.gz",
+        "bytes": 13354,
+        "sha256": "a64146b5c9a78a2fe685c5033f94f0edda121a8261a03cb19f2dd9a3b781b211"
+      }
+    },
+    {
+      "manifest": {
+        "id": "en.mangafire",
+        "name": "MangaFire",
+        "language": "en",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "6084907896154116083",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "en.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "en",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "1998944621602463790",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "en.topmanhuanet",
+        "name": "TopManhua.net",
+        "language": "en",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/en/topmanhuanet",
+          "sourceId": "6421630287504544593",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.topmanhuanet/1.0.0/source.tar.gz",
+        "bytes": 21595,
+        "sha256": "874c4ac5e9ab5272e98a52cc499e3ab424e0b30b385b55624f2cfd15ebc0f43c"
+      }
+    },
+    {
+      "manifest": {
+        "id": "en.vortexscans",
+        "name": "Vortex Scans",
+        "language": "en",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/en/vortexscans",
+          "sourceId": "2559570015828016575",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.vortexscans/1.0.0/source.tar.gz",
+        "bytes": 12479,
+        "sha256": "7ff772da09bc4bcc627fc0bf58a94f57573469ede8cef93ee46b33d92d20ed94"
+      }
+    },
+    {
+      "manifest": {
+        "id": "es-419.mangafire",
+        "name": "MangaFire",
+        "language": "es-419",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "3849324770075062403",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "es.mangafire",
+        "name": "MangaFire",
+        "language": "es",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "8098539940032331958",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "es.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "es",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "1286073245950890830",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "fr.mangafire",
+        "name": "MangaFire",
+        "language": "fr",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "6228021941803932286",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "fr.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "fr",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "7642759409549978864",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "id.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "id",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "932564577108614127",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "ja.mangafire",
+        "name": "MangaFire",
+        "language": "ja",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "524110931382140732",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt-br.mangafire",
+        "name": "MangaFire",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "7842137233968841729",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.imperiodabritannia",
+        "name": "Sagrado Império da Britannia",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/imperiodabritannia",
+          "sourceId": "7355004027880350247",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.imperiodabritannia/1.0.0/source.tar.gz",
+        "bytes": 14364,
+        "sha256": "d7b0e35bc7207eee7f1e25e4fb976163994812fc75f21cee84a41fafc084f6f3"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.lycantoons",
+        "name": "Lycan Toons",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/lycantoons",
+          "sourceId": "9117178890425713139",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.lycantoons/1.0.0/source.tar.gz",
+        "bytes": 13657,
+        "sha256": "0f0d9307fd0e7db4f9b01b8baf85ac225d833e125103d2276cf9e9bbd791a5c6"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.mangafire",
+        "name": "MangaFire",
+        "language": "pt",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": true,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangafire",
+          "sourceId": "758400875161895515",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangafire/1.0.0/source.tar.gz",
+        "bytes": 19404,
+        "sha256": "902e0d2b0bee6d23cb85240915bcc868bbe0deb2a71e2ae87160c856bad1bc00"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.mangaflix",
+        "name": "MangaFlix",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/mangaflix",
+          "sourceId": "6813136769153267900",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangaflix/1.0.0/source.tar.gz",
+        "bytes": 9259,
+        "sha256": "87e822835cf05cd7469e765ad47426250f223a7551e6f48788bb25578b84bb20"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.mangalivreto",
+        "name": "Manga Livre.to",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/mangalivreto",
+          "sourceId": "1281902081932329042",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangalivreto/1.0.0/source.tar.gz",
+        "bytes": 21622,
+        "sha256": "9099b77092b7dbdb07e04ae845651c4cc8f95ab73c55b3d3a1725b66a60a42c4"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.mangaonline",
+        "name": "Manga Online",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": false,
+          "dynamicFilters": false,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/mangaonline",
+          "sourceId": "2253598980094211710",
+          "license": "Apache-2.0"
+        },
+        "acceptedUpstreamSourceIds": [
+          "3930085636692943299",
+          "7203957529449460928"
+        ]
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangaonline/1.0.0/source.tar.gz",
+        "bytes": 12199,
+        "sha256": "7d59ae76c1c4660e2d038869c90cc0145fafd6dde500891a32239522256a97f6"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "3444662672352788181",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.montetai",
+        "name": "Monte Tai",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/montetai",
+          "sourceId": "7427054289018024291",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.0.0/source.tar.gz",
+        "bytes": 22264,
+        "sha256": "fb0349f5d66c6f1eb64fd9c87c71accc878d1e83d397b4a11a945aed366b91ca"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.mugiwarasoficial",
+        "name": "Mugiwaras Oficial",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": false,
+          "dynamicFilters": false,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/mugiwarasoficial",
+          "sourceId": "5560103996308474844",
+          "license": "Apache-2.0"
+        },
+        "acceptedUpstreamSourceIds": [
+          "2079534153507614534"
+        ]
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mugiwarasoficial/1.0.0/source.tar.gz",
+        "bytes": 16527,
+        "sha256": "aaa41620fe42105a9c10f7b536aefc3a9d8ed402ce2096ce01f2f66a016325c5"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.noxmanga",
+        "name": "NoxManga",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/remangas",
+          "sourceId": "7462657023971681136",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.noxmanga/1.0.0/source.tar.gz",
+        "bytes": 12734,
+        "sha256": "30b92b0651c3465d9971ce1e7b7c85b5157799572aa2ebde556dc0f432400171"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.saikaiscan",
+        "name": "Saikai Scan",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/saikaiscan",
+          "sourceId": "273341846992513187",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.saikaiscan/1.0.0/source.tar.gz",
+        "bytes": 11664,
+        "sha256": "9940da8d395954b906d1377f8f5b4e1beafa3d94cfee9090f1ab021c75ef5a32"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.taosect",
+        "name": "TaoSect",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": false,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "acceptedUpstreamSourceIds": [
+          "784276282691018699",
+          "2254206691424219256"
+        ]
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.taosect/1.0.0/source.tar.gz",
+        "bytes": 6784,
+        "sha256": "8b03cfe1014421131565f9f2c469d6fe57404161e569e77cbbe52f2370ec79fb"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.toonlivre",
+        "name": "ToonLivre",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": false,
+          "preferences": true,
+          "browserVerification": true,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/mangalivre",
+          "sourceId": "2834885536325274328",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.0/source.tar.gz",
+        "bytes": 16600,
+        "sha256": "6d645a8d4a6cc3fb6f667d72ebf31ef05f919334f80aa6dfe00017a2f65979c2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.yomucomics",
+        "name": "Yomu Comics",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/sssscanlator",
+          "sourceId": "1497838059713668619",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.yomucomics/1.0.0/source.tar.gz",
+        "bytes": 11099,
+        "sha256": "c747539d5614c7f7025df2dd8985a1087b5fd337a6b12ad58e0a86f75784bf9d"
+      }
+    },
+    {
+      "manifest": {
+        "id": "pt.yomumangas",
+        "name": "Yomu Mangás",
+        "language": "pt-BR",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": false,
+          "browserVerification": false,
+          "imageUrlResolution": true,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/pt/yomumangas",
+          "sourceId": "1636954121036022614",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.yomumangas/1.0.0/source.tar.gz",
+        "bytes": 11527,
+        "sha256": "2962beea7aef1c79e60616886df022f8c8b1f4a3de791afe56055b8e8a742fd1"
+      }
+    },
+    {
+      "manifest": {
+        "id": "ru.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "ru",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "3520485566708512181",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "th.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "th",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "6345211913721743017",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    },
+    {
+      "manifest": {
+        "id": "vi.mangaplus",
+        "name": "MANGA Plus by SHUEISHA",
+        "language": "vi",
+        "version": "1.0.0",
+        "manifestVersion": 1,
+        "nsfw": false,
+        "entrypoint": "index.mjs",
+        "capabilities": {
+          "popular": true,
+          "latestUpdates": true,
+          "filters": true,
+          "dynamicFilters": true,
+          "preferences": true,
+          "browserVerification": false,
+          "imageUrlResolution": false,
+          "upstreamIdentity": "offline"
+        },
+        "upstream": {
+          "repository": "https://github.com/keiyoushi/extensions-source",
+          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "path": "src/all/mangaplus",
+          "sourceId": "4696259977267090434",
+          "license": "Apache-2.0"
+        }
+      },
+      "package": {
+        "packageVersion": 1,
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/all.mangaplus/1.0.0/source.tar.gz",
+        "bytes": 16316,
+        "sha256": "4c9178427dffa8361502f2d4ffd5c1ee3a61cdec1a13cf49bff51a9c1c7178f2"
+      }
+    }
+  ]
+}
