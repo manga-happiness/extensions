@@ -751,7 +751,7 @@
         "id": "pt.mugiwarasoficial",
         "name": "Mugiwaras Oficial",
         "language": "pt-BR",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -777,9 +777,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mugiwarasoficial/1.0.0/source.tar.gz",
-        "bytes": 16527,
-        "sha256": "aaa41620fe42105a9c10f7b536aefc3a9d8ed402ce2096ce01f2f66a016325c5"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mugiwarasoficial/1.0.1/source.tar.gz",
+        "bytes": 17288,
+        "sha256": "fa8b2ec33799e78956ae451386f443deb335a782b76b94b91ed0bc51e0b2bf93"
       }
     },
     {

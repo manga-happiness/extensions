@@ -1,5 +1,7 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "63d71f8f31be887bfc58ab962f3a8713c408d23c",
-  "retired": {}
+  "sourceCommit": "d347aa982e57add3bf96f231fc0c1df8aa737ed4",
+  "retired": {
+    "releases/pt.mugiwarasoficial/1.0.0/source.tar.gz": "2026-12-12"
+  }
 }
