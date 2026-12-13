@@ -1,9 +1,10 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "ff053baba3bfd1ac2bfc0f6d7ceffdd73b060eeb",
+  "sourceCommit": "99472a3b95da79948787969d0f4a4203a658e5a4",
   "retired": {
     "releases/all.mangafire/1.0.0/source.tar.gz": "2026-12-12",
     "releases/en.topmanhuanet/1.0.0/source.tar.gz": "2026-12-12",
+    "releases/pt.lycantoons/1.0.0/source.tar.gz": "2026-12-13",
     "releases/pt.mangalivreto/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.montetai/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.mugiwarasoficial/1.0.0/source.tar.gz": "2026-12-12",

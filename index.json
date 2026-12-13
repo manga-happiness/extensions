@@ -480,7 +480,7 @@
         "id": "pt.lycantoons",
         "name": "Lycan Toons",
         "language": "pt-BR",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -503,9 +503,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.lycantoons/1.0.0/source.tar.gz",
-        "bytes": 13657,
-        "sha256": "0f0d9307fd0e7db4f9b01b8baf85ac225d833e125103d2276cf9e9bbd791a5c6"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.lycantoons/1.0.1/source.tar.gz",
+        "bytes": 14143,
+        "sha256": "df79496ca1a9a534606ddc484e5f457fcc75ebd5f7fa1acd029e0fb4169b13ab"
       }
     },
     {
