@@ -598,7 +598,7 @@
         "id": "pt.mangalivreto",
         "name": "Manga Livre.to",
         "language": "pt-BR",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -622,9 +622,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangalivreto/1.0.2/source.tar.gz",
-        "bytes": 22622,
-        "sha256": "7e05c3566a1b88bb057c9e72b444f61e61065b536a0591d2c0238604bec1c073"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangalivreto/1.0.3/source.tar.gz",
+        "bytes": 22656,
+        "sha256": "0666b9fc0c5f1035faeeab14647dc5e9d37d13615f5e19ff47c308af8517d8b4"
       }
     },
     {
@@ -705,7 +705,7 @@
         "id": "pt.montetai",
         "name": "Monte Tai",
         "language": "pt-BR",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -729,9 +729,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.0.2/source.tar.gz",
-        "bytes": 23254,
-        "sha256": "f52fdb23e7f2c9034da3a38be921b6c7365bbc54306a593af7dc8f45f2551da1"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.0.3/source.tar.gz",
+        "bytes": 23288,
+        "sha256": "f9ef201d403bce758fc9a9e8e59e17d339df97a7bc35eba60de983aa656d956a"
       }
     },
     {

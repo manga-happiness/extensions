@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "34a137cd6fc192ce1153f090029ad36699211ede",
+  "sourceCommit": "12d4bb08ce081838e2c0383cdbbbd742339dabca",
   "retired": {
     "releases/all.mangafire/1.0.0/source.tar.gz": "2026-12-12",
     "releases/all.mangafire/1.0.1/source.tar.gz": "2026-12-14",
@@ -15,9 +15,11 @@
     "releases/pt.mangaflix/1.0.0/source.tar.gz": "2026-12-14",
     "releases/pt.mangalivreto/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.mangalivreto/1.0.1/source.tar.gz": "2026-12-14",
+    "releases/pt.mangalivreto/1.0.2/source.tar.gz": "2026-12-16",
     "releases/pt.mangaonline/1.0.0/source.tar.gz": "2026-12-14",
     "releases/pt.montetai/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.montetai/1.0.1/source.tar.gz": "2026-12-14",
+    "releases/pt.montetai/1.0.2/source.tar.gz": "2026-12-16",
     "releases/pt.mugiwarasoficial/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.mugiwarasoficial/1.0.1/source.tar.gz": "2026-12-14",
     "releases/pt.noxmanga/1.0.0/source.tar.gz": "2026-12-14",
