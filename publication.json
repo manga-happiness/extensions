@@ -1,9 +1,10 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "12d4bb08ce081838e2c0383cdbbbd742339dabca",
+  "sourceCommit": "3b510ba84782f8f43dbe67447497c96e9f96a099",
   "retired": {
     "releases/all.mangafire/1.0.0/source.tar.gz": "2026-12-12",
     "releases/all.mangafire/1.0.1/source.tar.gz": "2026-12-14",
+    "releases/all.mangafire/1.0.2/source.tar.gz": "2026-12-19",
     "releases/all.mangaplus/1.0.0/source.tar.gz": "2026-12-14",
     "releases/en.asurascans/1.0.0/source.tar.gz": "2026-12-14",
     "releases/en.topmanhuanet/1.0.0/source.tar.gz": "2026-12-12",
