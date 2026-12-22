@@ -146,7 +146,7 @@
         "id": "en.vortexscans",
         "name": "Vortex Scans",
         "language": "en",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -161,7 +161,7 @@
         },
         "upstream": {
           "repository": "https://github.com/keiyoushi/extensions-source",
-          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "revision": "3b0a5e269ddf1284eaf99422f3100951f0aeb9fa",
           "path": "src/en/vortexscans",
           "sourceId": "2559570015828016575",
           "license": "Apache-2.0"
@@ -170,9 +170,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.vortexscans/1.0.1/source.tar.gz",
-        "bytes": 12598,
-        "sha256": "5f8297a9802838fe3b9876dce044883d02c8538a14a927771d83bcdc5bf0f0fe"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.vortexscans/1.0.2/source.tar.gz",
+        "bytes": 13177,
+        "sha256": "2ba3a2575f2f7f318622f88c0f4c20ec9f8c81b593717c52568d153fa232c460"
       }
     },
     {
@@ -705,7 +705,7 @@
         "id": "pt.montetai",
         "name": "Monte Tai",
         "language": "pt-BR",
-        "version": "1.0.3",
+        "version": "1.1.0",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -716,11 +716,11 @@
           "preferences": false,
           "browserVerification": false,
           "imageUrlResolution": true,
-          "upstreamIdentity": "offline"
+          "upstreamIdentity": "online"
         },
         "upstream": {
           "repository": "https://github.com/keiyoushi/extensions-source",
-          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "revision": "3b0a5e269ddf1284eaf99422f3100951f0aeb9fa",
           "path": "src/pt/montetai",
           "sourceId": "7427054289018024291",
           "license": "Apache-2.0"
@@ -729,9 +729,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.0.3/source.tar.gz",
-        "bytes": 23288,
-        "sha256": "f9ef201d403bce758fc9a9e8e59e17d339df97a7bc35eba60de983aa656d956a"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.1.0/source.tar.gz",
+        "bytes": 12382,
+        "sha256": "98fb16e7c0707d8c9a8deaef3376ca7a5b23aab011bcbb9067b14b51409817cd"
       }
     },
     {
