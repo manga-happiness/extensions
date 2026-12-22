@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "2a0bf68bfde9c5dfb22c5696c6b9fbffc677a04c",
+  "sourceCommit": "2c2d9f0b6fbe16d10b6dba0d1ba7171328bf8703",
   "retired": {
     "releases/all.mangafire/1.0.0/source.tar.gz": "2026-12-12",
     "releases/all.mangafire/1.0.1/source.tar.gz": "2026-12-14",
@@ -37,6 +37,7 @@
     "releases/pt.mugiwarasoficial/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.mugiwarasoficial/1.0.1/source.tar.gz": "2026-12-14",
     "releases/pt.mugiwarasoficial/1.0.2/source.tar.gz": "2026-12-22",
+    "releases/pt.mugiwarasoficial/1.0.3/source.tar.gz": "2026-12-22",
     "releases/pt.noxmanga/1.0.0/source.tar.gz": "2026-12-14",
     "releases/pt.noxmanga/1.0.1/source.tar.gz": "2026-12-22",
     "releases/pt.saikaiscan/1.0.0/source.tar.gz": "2026-12-14",
