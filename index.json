@@ -42,7 +42,7 @@
         "id": "en.asurascans",
         "name": "Asura Scans",
         "language": "en",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -66,9 +66,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.asurascans/1.0.2/source.tar.gz",
-        "bytes": 13455,
-        "sha256": "25b72c6bac14321e5a52905fe98e0690ee1ed610841e739969ad608c44132359"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.asurascans/1.0.3/source.tar.gz",
+        "bytes": 13487,
+        "sha256": "b9238d242325f621f188a49a680698443d4f371a8c627cd74037fd107971fd65"
       }
     },
     {
