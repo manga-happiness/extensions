@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "2c2d9f0b6fbe16d10b6dba0d1ba7171328bf8703",
+  "sourceCommit": "05b8ce2a4cc48fdc39bd158b562cedfb6e53deee",
   "retired": {
     "releases/all.mangafire/1.0.0/source.tar.gz": "2026-12-12",
     "releases/all.mangafire/1.0.1/source.tar.gz": "2026-12-14",
@@ -27,6 +27,7 @@
     "releases/pt.mangalivreto/1.0.1/source.tar.gz": "2026-12-14",
     "releases/pt.mangalivreto/1.0.2/source.tar.gz": "2026-12-16",
     "releases/pt.mangalivreto/1.0.3/source.tar.gz": "2026-12-22",
+    "releases/pt.mangalivreto/1.0.4/source.tar.gz": "2026-12-23",
     "releases/pt.mangaonline/1.0.0/source.tar.gz": "2026-12-14",
     "releases/pt.mangaonline/1.0.1/source.tar.gz": "2026-12-22",
     "releases/pt.montetai/1.0.0/source.tar.gz": "2026-12-12",
@@ -34,6 +35,7 @@
     "releases/pt.montetai/1.0.2/source.tar.gz": "2026-12-16",
     "releases/pt.montetai/1.0.3/source.tar.gz": "2026-12-22",
     "releases/pt.montetai/1.1.0/source.tar.gz": "2026-12-22",
+    "releases/pt.montetai/1.1.1/source.tar.gz": "2026-12-23",
     "releases/pt.mugiwarasoficial/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.mugiwarasoficial/1.0.1/source.tar.gz": "2026-12-14",
     "releases/pt.mugiwarasoficial/1.0.2/source.tar.gz": "2026-12-22",
@@ -47,6 +49,7 @@
     "releases/pt.toonlivre/1.0.0/source.tar.gz": "2026-12-12",
     "releases/pt.toonlivre/1.0.1/source.tar.gz": "2026-12-14",
     "releases/pt.toonlivre/1.0.2/source.tar.gz": "2026-12-22",
+    "releases/pt.toonlivre/1.0.3/source.tar.gz": "2026-12-23",
     "releases/pt.yomucomics/1.0.0/source.tar.gz": "2026-12-14",
     "releases/pt.yomucomics/1.0.1/source.tar.gz": "2026-12-22",
     "releases/pt.yomumangas/1.0.0/source.tar.gz": "2026-12-14",

@@ -605,7 +605,7 @@
         "id": "pt.mangalivreto",
         "name": "Manga Livre.to",
         "language": "pt-BR",
-        "version": "1.0.4",
+        "version": "1.0.5",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -629,9 +629,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangalivreto/1.0.4/source.tar.gz",
-        "bytes": 22656,
-        "sha256": "18be150b75e64b7ea7602d88a53c50cf45e6e3caf2bbebae1fef03e9ed79a4a4"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangalivreto/1.0.5/source.tar.gz",
+        "bytes": 22662,
+        "sha256": "228957d16e908619992c647ad53bcbe362a63f0d3d4233cc6a84d2f12b919b92"
       }
     },
     {
@@ -712,7 +712,7 @@
         "id": "pt.montetai",
         "name": "Monte Tai",
         "language": "pt-BR",
-        "version": "1.1.1",
+        "version": "1.1.2",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -736,9 +736,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.1.1/source.tar.gz",
-        "bytes": 12387,
-        "sha256": "fd085a899cfc5e1595978211662d8446c4ef86235b93ca6fbe31fc3c4f23d2a9"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.montetai/1.1.2/source.tar.gz",
+        "bytes": 13442,
+        "sha256": "8c03073b2ce3c94ec92fb9263bf62bdf25dcced08f6568249689ca2bd466f932"
       }
     },
     {
@@ -883,7 +883,7 @@
         "id": "pt.toonlivre",
         "name": "ToonLivre",
         "language": "pt-BR",
-        "version": "1.0.3",
+        "version": "1.0.4",
         "manifestVersion": 1,
         "nsfw": false,
         "entrypoint": "index.mjs",
@@ -908,9 +908,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.3/source.tar.gz",
-        "bytes": 19807,
-        "sha256": "0e4076fca7cf479595d57a03d72b5ef7b16749d05a3e255e126d057d78fd5d14"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.4/source.tar.gz",
+        "bytes": 19959,
+        "sha256": "5aa6bd1560f36ec4a7fe273d0357f7bda17e0aa242f5e48026976dd6bdc0ed14"
       }
     },
     {
