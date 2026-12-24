@@ -639,7 +639,7 @@
         "id": "pt.mangaonline",
         "name": "Manga Online",
         "language": "pt-BR",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -667,9 +667,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangaonline/1.0.2/source.tar.gz",
-        "bytes": 12322,
-        "sha256": "f4a32428404aa836c1c7dd6da482da3bb1c037816e2d77552e85a164361b1987"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangaonline/1.0.3/source.tar.gz",
+        "bytes": 12612,
+        "sha256": "4adf3e76d344215fffce0afbd18c4acb2df844dac25861edcdaf7904759386be"
       }
     },
     {
