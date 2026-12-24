@@ -1,12 +1,13 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "aee16bbfe7652c655f7a8c49b4a63e82427b9b9f",
+  "sourceCommit": "68e0e1ff9d3b79149f802ad6bf79ddc593d1d76e",
   "retired": {
     "releases/all.mangafire/1.0.0/source.tar.gz": "2026-12-12",
     "releases/all.mangafire/1.0.1/source.tar.gz": "2026-12-14",
     "releases/all.mangafire/1.0.2/source.tar.gz": "2026-12-19",
     "releases/all.mangafire/1.1.0/source.tar.gz": "2026-12-19",
     "releases/all.mangafire/1.1.1/source.tar.gz": "2026-12-22",
+    "releases/all.mangafire/1.2.0/source.tar.gz": "2026-12-24",
     "releases/all.mangaplus/1.0.0/source.tar.gz": "2026-12-14",
     "releases/all.mangaplus/1.0.1/source.tar.gz": "2026-12-22",
     "releases/en.asurascans/1.0.0/source.tar.gz": "2026-12-14",
@@ -51,6 +52,7 @@
     "releases/pt.toonlivre/1.0.1/source.tar.gz": "2026-12-14",
     "releases/pt.toonlivre/1.0.2/source.tar.gz": "2026-12-22",
     "releases/pt.toonlivre/1.0.3/source.tar.gz": "2026-12-23",
+    "releases/pt.toonlivre/1.0.4/source.tar.gz": "2026-12-24",
     "releases/pt.yomucomics/1.0.0/source.tar.gz": "2026-12-14",
     "releases/pt.yomucomics/1.0.1/source.tar.gz": "2026-12-22",
     "releases/pt.yomumangas/1.0.0/source.tar.gz": "2026-12-14",
