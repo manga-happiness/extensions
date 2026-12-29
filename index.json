@@ -147,7 +147,7 @@
         "id": "en.vortexscans",
         "name": "Vortex Scans",
         "language": "en",
-        "version": "1.0.3",
+        "version": "1.0.4",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
@@ -162,7 +162,7 @@
         },
         "upstream": {
           "repository": "https://github.com/keiyoushi/extensions-source",
-          "revision": "3b0a5e269ddf1284eaf99422f3100951f0aeb9fa",
+          "revision": "8ca05b73ada878e8619bd9ed342171bffda107f4",
           "path": "src/en/vortexscans",
           "sourceId": "2559570015828016575",
           "license": "Apache-2.0"
@@ -171,9 +171,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.vortexscans/1.0.3/source.tar.gz",
-        "bytes": 13204,
-        "sha256": "c5b5e93b4a45d4660e09207cc284345c4cafcfb6f9077d7b1c905fbb8fc96e74"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/en.vortexscans/1.0.4/source.tar.gz",
+        "bytes": 13263,
+        "sha256": "b6c2b735d016f3393461293c9c58c0bbd489958dfd37be8d11a3b017943eac52"
       }
     },
     {
@@ -639,12 +639,12 @@
         "id": "pt.mangaonline",
         "name": "Manga Online",
         "language": "pt-BR",
-        "version": "1.0.3",
+        "version": "1.1.0",
         "manifestVersion": 1,
         "entrypoint": "index.mjs",
         "capabilities": {
           "popular": true,
-          "latestUpdates": true,
+          "latestUpdates": false,
           "filters": false,
           "dynamicFilters": false,
           "preferences": false,
@@ -654,7 +654,7 @@
         },
         "upstream": {
           "repository": "https://github.com/keiyoushi/extensions-source",
-          "revision": "ef952a64df831c33c29c276d9c283b4cd7633ce1",
+          "revision": "8ca05b73ada878e8619bd9ed342171bffda107f4",
           "path": "src/pt/mangaonline",
           "sourceId": "2253598980094211710",
           "license": "Apache-2.0"
@@ -667,9 +667,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangaonline/1.0.3/source.tar.gz",
-        "bytes": 12612,
-        "sha256": "4adf3e76d344215fffce0afbd18c4acb2df844dac25861edcdaf7904759386be"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.mangaonline/1.1.0/source.tar.gz",
+        "bytes": 12207,
+        "sha256": "44ae74498e1655e16e98ad7654424b61a374e86dc17c7c4816d70eaf53644e4b"
       }
     },
     {
@@ -883,9 +883,9 @@
         "id": "pt.toonlivre",
         "name": "ToonLivre",
         "language": "pt-BR",
-        "version": "1.0.5",
+        "version": "1.0.6",
         "manifestVersion": 1,
-        "nsfw": false,
+        "nsfw": true,
         "entrypoint": "index.mjs",
         "capabilities": {
           "popular": true,
@@ -899,7 +899,7 @@
         },
         "upstream": {
           "repository": "https://github.com/keiyoushi/extensions-source",
-          "revision": "755aba3059995425eeab7353ea83990c944e5032",
+          "revision": "8ca05b73ada878e8619bd9ed342171bffda107f4",
           "path": "src/pt/mangalivre",
           "sourceId": "2834885536325274328",
           "license": "Apache-2.0"
@@ -908,9 +908,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.5/source.tar.gz",
-        "bytes": 20051,
-        "sha256": "4d80466c554efdbf963ca01be9fc339c04043e68937e13576228557935d89ef3"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.6/source.tar.gz",
+        "bytes": 20429,
+        "sha256": "66afb103a3196e9054774ebd34d435522d04a3d332f11f517787ef9e533491fe"
       }
     },
     {
