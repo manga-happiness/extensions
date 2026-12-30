@@ -883,7 +883,7 @@
         "id": "pt.toonlivre",
         "name": "ToonLivre",
         "language": "pt-BR",
-        "version": "1.0.7",
+        "version": "1.0.8",
         "manifestVersion": 1,
         "nsfw": true,
         "entrypoint": "index.mjs",
@@ -908,9 +908,9 @@
       },
       "package": {
         "packageVersion": 1,
-        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.7/source.tar.gz",
-        "bytes": 24299,
-        "sha256": "977bf85678b9fcc9229202083c648e5b9187c0b8ed257fbc99265306d55804f2"
+        "url": "https://raw.githubusercontent.com/manga-happiness/extensions/master/releases/pt.toonlivre/1.0.8/source.tar.gz",
+        "bytes": 24522,
+        "sha256": "bc7e21467640178169bf0496cfdae60ec02df54597ff07c100141de895732b6b"
       }
     },
     {
